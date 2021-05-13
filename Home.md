@@ -1,3 +1,3 @@
 Welcome to the WebhookTest wiki!
 
-https://app-test-102.azurewebsites.net/api/HttpTrigger1
+https://app-webhook-test-101.azurewebsites.net/api/HttpTrigger1
